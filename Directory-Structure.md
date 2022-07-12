@@ -19,8 +19,8 @@
  ┣ 📂ProductList           # 상품 리스트
  ┃ ┣ 📜ProductList.js      # 상품 리스트 섹션
  ┃ ┣ 📜Product.js          # 상품 정보 Box
- ┣ 📂RecentlyViewed.js     # 최근 본 상품
- ┣ 📂Compare.js            # 비교하기
+ ┣ 📂RecentlyViewed        # 최근 본 상품
+ ┣ 📂Compare               # 비교하기
  ┣ 📜Option.js             # 상품 조건 검색 아코디언
 ```
 
