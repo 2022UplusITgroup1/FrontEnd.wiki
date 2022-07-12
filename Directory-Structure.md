@@ -16,6 +16,11 @@
  ┃ ┣ 📜Layout.js           # 기본 (헤더 + 섹션 + 푸터)
  ┃ ┣ 📜Header.js           # 헤더
  ┃ ┣ 📜Footer.js           # 푸터
+ ┣ 📜Option.js             # 상품 조건 검색 아코디언
+ ┣ 📜ProductList.js        # 상품 리스트
+ ┣ 📜Product.js            # 상품 정보 Box
+ ┣ 📜RecentlyViewed.js     # 최근 본 상품
+ ┣ 📜Compare.js            # 비교하기
 ```
 
 ## Pages
