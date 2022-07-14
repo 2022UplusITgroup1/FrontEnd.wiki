@@ -19,11 +19,11 @@
  ┣ 📂ProductList           # 상품 리스트
  ┃ ┣ 📜ProductList.js      # 상품 리스트 섹션
  ┃ ┣ 📜Product.js          # 상품 정보 Box
+ ┣ 📂Option                # 상품 조건 검색 아코디언
+ ┣ 📂Compare               # 비교하기
+ ┣ 📂RecentlyViewed        # 최근 본 상품
  ┣ 📂ProductDetail         # 상세 페이지 상품 정보 Box
  ┣ 📂OrderDetail           # 주문 페이지 상품 정보 Box
- ┣ 📂RecentlyViewed        # 최근 본 상품
- ┣ 📂Compare               # 비교하기
- ┣ 📂Option                # 상품 조건 검색 아코디언
 ```
 
 ## Pages
