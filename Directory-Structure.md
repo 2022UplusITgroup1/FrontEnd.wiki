@@ -13,15 +13,17 @@
 ```
 📂components
  ┣ 📂Layout                # 레이아웃
- ┃ ┣ 📜Layout.js           # 기본 (헤더 + 섹션 + 푸터)
- ┃ ┣ 📜Header.js           # 헤더
- ┃ ┣ 📜Footer.js           # 푸터
+ ┃ ┣ 📂Layout              # 기본 (헤더 + 섹션 + 푸터)
+ ┃ ┣ 📂Header              # 헤더
+ ┃ ┣ 📂Footer              # 푸터
  ┣ 📂ProductList           # 상품 리스트
  ┃ ┣ 📜ProductList.js      # 상품 리스트 섹션
  ┃ ┣ 📜Product.js          # 상품 정보 Box
+ ┣ 📂ProductDetail         # 상세 페이지 상품 정보 Box
+ ┣ 📂OrderDetail           # 주문 페이지 상품 정보 Box
  ┣ 📂RecentlyViewed        # 최근 본 상품
  ┣ 📂Compare               # 비교하기
- ┣ 📜Option.js             # 상품 조건 검색 아코디언
+ ┣ 📂Option                # 상품 조건 검색 아코디언
 ```
 
 ## Pages
