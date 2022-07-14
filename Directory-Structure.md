@@ -33,6 +33,10 @@
  ┣ 📂List                  # 상품 리스트 페이지
  ┣ 📂Detail                # 상품 상세 페이지
  ┣ 📂Order                 # 상품 주문 페이지
+ ┃ ┣ 📜Order.js            # 주문
+ ┃ ┣ 📜OrderResult.js      # 주문 완료
  ┣ 📂Search                # 상품 검색 결과 페이지
- ┣ 📂Inquiry               # 상품 조회 페이지 - 조회하기 & 조회 결과
+ ┣ 📂Inquiry               # 주문 조회 페이지
+ ┃ ┣ 📜Inquiry.js          # 주문 조회
+ ┃ ┣ 📜InquiryResult.js    # 주문 조회 결과
 ```
