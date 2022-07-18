@@ -30,8 +30,15 @@ category: 5G/4G
 
 **[API GET]**
 ```
-product: 상품 리스트 전체
-plan: 요금 리스트 전체
+products: 상품 리스트 전체
+plans: 요금 리스트 전체
+latestProducts: 최근 본 상품 (예정)
+```
+
+**[함수]**
+```
+getProducts: 상품 리스트 전체 가져오기
+getPlans: 요금 리스트 전체 가져오기
 ```
 
 ---
