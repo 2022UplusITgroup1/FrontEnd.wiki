@@ -14,6 +14,8 @@
  ┃ ┣ 📜Store.js            # Redux Store
 ```
 
+---
+
 ## Components
 ```
 📂components
@@ -32,6 +34,8 @@
  ┣ 📂RecentlyViewed        # 최근 본 상품
 ```
 
+---
+
 ## Pages
 ```
 📂pages
@@ -47,19 +51,23 @@
  ┣ 📂Search                # 상품 검색 결과 페이지
 ```
 
-# Redux
-## Actions
+---
+
+## Redux
+### Actions
 ```
 📂actions
  ┣ 📜index.js              # action type & 함수 모음
 ```
 
-## Reducer
+### Reducer
 ```
 📂reducer
  ┣ 📜changeOptionReducer.js # 옵션 선택 시, 발생하는 reducer
  ┣ 📜index.js               # reducer combine
 ```
+
+---
 
 ## Utils
 ```
