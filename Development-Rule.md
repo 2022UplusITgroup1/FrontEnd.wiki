@@ -34,4 +34,18 @@
 
     }
 
+
+### [REACT]
+* import 순서
+  - "react" Hooks > react 모듈 (axios, ...) > module.css > component > 그 외
+
+* URI 는 env 변수로 사용
+
+* 변수, 함수 이름 lowerCamelCase
+
+* useState => [variable, setVariable] 형태 (set 함수도 lowerCamelCase)
+
+* 선언 순서
+  - 변수 > 함수 > (useEffect, ...) > return
+
 * 추가사항있으면 추가하기~
