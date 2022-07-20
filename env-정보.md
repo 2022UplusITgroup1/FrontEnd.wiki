@@ -1,4 +1,5 @@
 * package.json 과 같은 디렉토리에 .env 파일 생성
+* gitignore 에 .env 추가
 * env 파일 수정 시, npm 다시 start 해야 적용
 
 
